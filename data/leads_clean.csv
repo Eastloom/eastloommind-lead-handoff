@@ -1,0 +1,3 @@
+lead_id,company,contact_ref,demand,source,received_at,contact_permission
+0001,示例公司甲,demo-contact-clean-001,经营日报,示例表单A,2026-12-01,yes
+0002,示例公司甲,demo-contact-clean-001,经营日报,示例表单B,2026-12-03,yes

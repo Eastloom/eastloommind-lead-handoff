@@ -1,0 +1,16 @@
+lead_id,company,contact_ref,demand,source,received_at,contact_permission
+L001,示例公司甲,demo-contact-001,经营日报,示例表单A,2026-12-01,yes
+L002,示例公司甲,demo-contact-001,经营日报,示例表单B,2026-12-03,yes
+L003,示例公司乙,demo-contact-002,知识库,示例导入C,2026-12-02,yes
+L004,示例公司丙,demo-contact-003,经营日报,示例表单A,2026-12-01,yes
+L005,示例公司丙,demo-contact-003,经营日报,示例导入C,2026-12-03,no
+L006,示例公司丁,demo-contact-004,ERP,示例表单B,2026-12-02,unknown
+L007,示例公司戊,demo-contact-005,ERP,示例表单A,2026-12-01,yes
+L008,示例公司戊,demo-contact-005,知识库,示例表单B,2026-12-03,yes
+L009,示例公司己,demo-contact-006,ERP,示例表单A,2026-12-01,yes
+L010,示例公司庚,demo-contact-006,ERP,示例导入C,2026-12-03,yes
+L011,,demo-contact-007,经营日报,示例表单A,2026-12-01,yes
+L012,示例公司辛,demo-contact-008,知识库,示例表单B,2026-12-01,yes
+L012,示例公司辛,demo-contact-009,知识库,示例导入C,2026-12-02,yes
+L013,示例公司壬,demo-contact-010,ERP,示例表单A,2026-12-05,yes
+L014,示例公司癸,,知识库,示例表单B,2026-12-03,yes

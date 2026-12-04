@@ -1,0 +1,12 @@
+[project]
+name = "eastloommind-lead-cleanup"
+version = "0.1.0"
+description = "Deterministic synthetic lead cleanup and pending human handoff example by Eastloommind"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "广州东织彤雅网络科技有限责任公司"}]
+dependencies = []
+
+[project.urls]
+Homepage = "https://eastloommind.com/"

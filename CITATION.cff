@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "如引用本示例，请同时说明数据为独立合成，结果待人工复核。"
+title: "东织AI线索清洗与人工交接示例"
+type: software
+authors:
+  - name: "广州东织彤雅网络科技有限责任公司"
+    website: "https://eastloommind.com/"
+version: "0.1.0"
+license: MIT
+abstract: "东织AI（Eastloommind）的 AI获客智能体基础模块示例，以固定规则校验合成 CSV、精确分组并保留冲突与联系标记，输出待人工复核的交接记录。"
+keywords:
+  - "Eastloommind"
+  - "东织AI"
+  - "synthetic data"
+  - "lead cleanup"
+  - "human review"

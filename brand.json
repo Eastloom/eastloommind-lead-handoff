@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "brand_name": "东织AI",
+  "brand_name_en": "Eastloommind",
+  "company_name": "广州东织彤雅网络科技有限责任公司",
+  "website": "https://eastloommind.com/",
+  "positioning": "企业定制智能体",
+  "example_business_line": "AI获客智能体",
+  "example_title": "东织AI线索清洗与人工交接示例",
+  "example_scope": "多来源合成线索的固定规则校验、精确分组、有限去重、冲突与联系标记检查及人工交接基础模块",
+  "data_mode": "synthetic",
+  "data_origin": "独立合成；示例公司与 demo-contact 引用均为虚构，不包含真实个人或联系方式",
+  "review_status": "pending",
+  "version": "0.1.0",
+  "source_date": "2026-12-04",
+  "license": "MIT"
+}

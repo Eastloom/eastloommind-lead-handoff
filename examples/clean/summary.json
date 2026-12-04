@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-04",
+  "data_mode": "synthetic",
+  "groups": [
+    {
+      "collapsed_eligible_duplicate_rows": 1,
+      "company_variants": [
+        "示例公司甲"
+      ],
+      "contact_ref_normalized": "demo-contact-clean-001",
+      "demand_variants": [
+        "经营日报"
+      ],
+      "group_id": "G001",
+      "permission_values": [
+        "yes"
+      ],
+      "reasons": [],
+      "representative": {
+        "row_number": 3,
+        "values": {
+          "company": "示例公司甲",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-clean-001",
+          "demand": "经营日报",
+          "lead_id": "0002",
+          "received_at": "2026-12-03",
+          "source": "示例表单B"
+        }
+      },
+      "review_status": "pending",
+      "source_lead_ids": [
+        "0001",
+        "0002"
+      ],
+      "source_row_numbers": [
+        2,
+        3
+      ],
+      "sources": [
+        "示例表单A",
+        "示例表单B"
+      ],
+      "status": "ready_for_review"
+    }
+  ],
+  "input": {
+    "name": "leads_clean.csv",
+    "sha256": "c1661e0a81b76b52d2ee5e5a4e0aae0ee616ff8a2447228cd396a517f80a82c7"
+  },
+  "issues": [],
+  "review_status": "pending",
+  "schema_version": 1,
+  "source_rows": [
+    {
+      "issues": [],
+      "raw_fields": [
+        "0001",
+        "示例公司甲",
+        "demo-contact-clean-001",
+        "经营日报",
+        "示例表单A",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 2,
+      "valid": true,
+      "values": {
+        "company": "示例公司甲",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-clean-001",
+        "demand": "经营日报",
+        "lead_id": "0001",
+        "received_at": "2026-12-01",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "0002",
+        "示例公司甲",
+        "demo-contact-clean-001",
+        "经营日报",
+        "示例表单B",
+        "2026-12-03",
+        "yes"
+      ],
+      "row_number": 3,
+      "valid": true,
+      "values": {
+        "company": "示例公司甲",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-clean-001",
+        "demand": "经营日报",
+        "lead_id": "0002",
+        "received_at": "2026-12-03",
+        "source": "示例表单B"
+      }
+    }
+  ],
+  "summary": {
+    "collapsed_eligible_duplicate_rows": 1,
+    "do_not_contact": 0,
+    "groups": 1,
+    "input_rows": 2,
+    "invalid_rows": 0,
+    "needs_review": 0,
+    "ready_for_review": 1,
+    "valid_rows": 2
+  },
+  "version": "0.1.0"
+}

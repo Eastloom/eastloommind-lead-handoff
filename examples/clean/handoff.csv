@@ -1,0 +1,2 @@
+record_type,input_sha256,as_of,group_id,contact_ref_normalized,status,review_status,reasons,company_variants,demand_variants,source_lead_ids,sources,source_row_numbers,representative_lead_id,representative_received_at,collapsed_eligible_duplicate_rows
+group,c1661e0a81b76b52d2ee5e5a4e0aae0ee616ff8a2447228cd396a517f80a82c7,2026-12-04,G001,demo-contact-clean-001,ready_for_review,pending,[],"[""示例公司甲""]","[""经营日报""]","[""0001"", ""0002""]","[""示例表单A"", ""示例表单B""]","[2, 3]",0002,2026-12-03,1

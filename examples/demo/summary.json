@@ -1,0 +1,674 @@
+{
+  "as_of": "2026-12-04",
+  "data_mode": "synthetic",
+  "groups": [
+    {
+      "collapsed_eligible_duplicate_rows": 1,
+      "company_variants": [
+        "示例公司甲"
+      ],
+      "contact_ref_normalized": "demo-contact-001",
+      "demand_variants": [
+        "经营日报"
+      ],
+      "group_id": "G001",
+      "permission_values": [
+        "yes"
+      ],
+      "reasons": [],
+      "representative": {
+        "row_number": 3,
+        "values": {
+          "company": "示例公司甲",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-001",
+          "demand": "经营日报",
+          "lead_id": "L002",
+          "received_at": "2026-12-03",
+          "source": "示例表单B"
+        }
+      },
+      "review_status": "pending",
+      "source_lead_ids": [
+        "L001",
+        "L002"
+      ],
+      "source_row_numbers": [
+        2,
+        3
+      ],
+      "sources": [
+        "示例表单A",
+        "示例表单B"
+      ],
+      "status": "ready_for_review"
+    },
+    {
+      "collapsed_eligible_duplicate_rows": 0,
+      "company_variants": [
+        "示例公司乙"
+      ],
+      "contact_ref_normalized": "demo-contact-002",
+      "demand_variants": [
+        "知识库"
+      ],
+      "group_id": "G002",
+      "permission_values": [
+        "yes"
+      ],
+      "reasons": [],
+      "representative": {
+        "row_number": 4,
+        "values": {
+          "company": "示例公司乙",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-002",
+          "demand": "知识库",
+          "lead_id": "L003",
+          "received_at": "2026-12-02",
+          "source": "示例导入C"
+        }
+      },
+      "review_status": "pending",
+      "source_lead_ids": [
+        "L003"
+      ],
+      "source_row_numbers": [
+        4
+      ],
+      "sources": [
+        "示例导入C"
+      ],
+      "status": "ready_for_review"
+    },
+    {
+      "collapsed_eligible_duplicate_rows": 0,
+      "company_variants": [
+        "示例公司丙"
+      ],
+      "contact_ref_normalized": "demo-contact-003",
+      "demand_variants": [
+        "经营日报"
+      ],
+      "group_id": "G003",
+      "permission_values": [
+        "no",
+        "yes"
+      ],
+      "reasons": [
+        "permission_no"
+      ],
+      "representative": null,
+      "review_status": "pending",
+      "source_lead_ids": [
+        "L004",
+        "L005"
+      ],
+      "source_row_numbers": [
+        5,
+        6
+      ],
+      "sources": [
+        "示例表单A",
+        "示例导入C"
+      ],
+      "status": "do_not_contact"
+    },
+    {
+      "collapsed_eligible_duplicate_rows": 0,
+      "company_variants": [
+        "示例公司丁"
+      ],
+      "contact_ref_normalized": "demo-contact-004",
+      "demand_variants": [
+        "ERP"
+      ],
+      "group_id": "G004",
+      "permission_values": [
+        "unknown"
+      ],
+      "reasons": [
+        "permission_unknown"
+      ],
+      "representative": null,
+      "review_status": "pending",
+      "source_lead_ids": [
+        "L006"
+      ],
+      "source_row_numbers": [
+        7
+      ],
+      "sources": [
+        "示例表单B"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "collapsed_eligible_duplicate_rows": 0,
+      "company_variants": [
+        "示例公司戊"
+      ],
+      "contact_ref_normalized": "demo-contact-005",
+      "demand_variants": [
+        "ERP",
+        "知识库"
+      ],
+      "group_id": "G005",
+      "permission_values": [
+        "yes"
+      ],
+      "reasons": [
+        "demand_conflict"
+      ],
+      "representative": null,
+      "review_status": "pending",
+      "source_lead_ids": [
+        "L007",
+        "L008"
+      ],
+      "source_row_numbers": [
+        8,
+        9
+      ],
+      "sources": [
+        "示例表单A",
+        "示例表单B"
+      ],
+      "status": "needs_review"
+    },
+    {
+      "collapsed_eligible_duplicate_rows": 0,
+      "company_variants": [
+        "示例公司己",
+        "示例公司庚"
+      ],
+      "contact_ref_normalized": "demo-contact-006",
+      "demand_variants": [
+        "ERP"
+      ],
+      "group_id": "G006",
+      "permission_values": [
+        "yes"
+      ],
+      "reasons": [
+        "company_conflict"
+      ],
+      "representative": null,
+      "review_status": "pending",
+      "source_lead_ids": [
+        "L009",
+        "L010"
+      ],
+      "source_row_numbers": [
+        10,
+        11
+      ],
+      "sources": [
+        "示例表单A",
+        "示例导入C"
+      ],
+      "status": "needs_review"
+    }
+  ],
+  "input": {
+    "name": "leads_demo.csv",
+    "sha256": "fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b"
+  },
+  "issues": [
+    {
+      "code": "required",
+      "contact_permission": "yes",
+      "contact_ref": "demo-contact-007",
+      "field": "company",
+      "lead_id": "L011",
+      "message": "Required field is blank.",
+      "row_number": 12
+    },
+    {
+      "code": "duplicate_lead_id",
+      "contact_permission": "yes",
+      "contact_ref": "demo-contact-008",
+      "field": "lead_id",
+      "lead_id": "L012",
+      "message": "Every occurrence of a repeated normalized lead_id is invalid.",
+      "row_number": 13
+    },
+    {
+      "code": "duplicate_lead_id",
+      "contact_permission": "yes",
+      "contact_ref": "demo-contact-009",
+      "field": "lead_id",
+      "lead_id": "L012",
+      "message": "Every occurrence of a repeated normalized lead_id is invalid.",
+      "row_number": 14
+    },
+    {
+      "code": "future_date",
+      "contact_permission": "yes",
+      "contact_ref": "demo-contact-010",
+      "field": "received_at",
+      "lead_id": "L013",
+      "message": "Received date is later than as_of.",
+      "row_number": 15
+    },
+    {
+      "code": "required",
+      "contact_permission": "yes",
+      "contact_ref": "",
+      "field": "contact_ref",
+      "lead_id": "L014",
+      "message": "Required field is blank.",
+      "row_number": 16
+    }
+  ],
+  "review_status": "pending",
+  "schema_version": 1,
+  "source_rows": [
+    {
+      "issues": [],
+      "raw_fields": [
+        "L001",
+        "示例公司甲",
+        "demo-contact-001",
+        "经营日报",
+        "示例表单A",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 2,
+      "valid": true,
+      "values": {
+        "company": "示例公司甲",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-001",
+        "demand": "经营日报",
+        "lead_id": "L001",
+        "received_at": "2026-12-01",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L002",
+        "示例公司甲",
+        "demo-contact-001",
+        "经营日报",
+        "示例表单B",
+        "2026-12-03",
+        "yes"
+      ],
+      "row_number": 3,
+      "valid": true,
+      "values": {
+        "company": "示例公司甲",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-001",
+        "demand": "经营日报",
+        "lead_id": "L002",
+        "received_at": "2026-12-03",
+        "source": "示例表单B"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L003",
+        "示例公司乙",
+        "demo-contact-002",
+        "知识库",
+        "示例导入C",
+        "2026-12-02",
+        "yes"
+      ],
+      "row_number": 4,
+      "valid": true,
+      "values": {
+        "company": "示例公司乙",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-002",
+        "demand": "知识库",
+        "lead_id": "L003",
+        "received_at": "2026-12-02",
+        "source": "示例导入C"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L004",
+        "示例公司丙",
+        "demo-contact-003",
+        "经营日报",
+        "示例表单A",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 5,
+      "valid": true,
+      "values": {
+        "company": "示例公司丙",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-003",
+        "demand": "经营日报",
+        "lead_id": "L004",
+        "received_at": "2026-12-01",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L005",
+        "示例公司丙",
+        "demo-contact-003",
+        "经营日报",
+        "示例导入C",
+        "2026-12-03",
+        "no"
+      ],
+      "row_number": 6,
+      "valid": true,
+      "values": {
+        "company": "示例公司丙",
+        "contact_permission": "no",
+        "contact_ref": "demo-contact-003",
+        "demand": "经营日报",
+        "lead_id": "L005",
+        "received_at": "2026-12-03",
+        "source": "示例导入C"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L006",
+        "示例公司丁",
+        "demo-contact-004",
+        "ERP",
+        "示例表单B",
+        "2026-12-02",
+        "unknown"
+      ],
+      "row_number": 7,
+      "valid": true,
+      "values": {
+        "company": "示例公司丁",
+        "contact_permission": "unknown",
+        "contact_ref": "demo-contact-004",
+        "demand": "ERP",
+        "lead_id": "L006",
+        "received_at": "2026-12-02",
+        "source": "示例表单B"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L007",
+        "示例公司戊",
+        "demo-contact-005",
+        "ERP",
+        "示例表单A",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 8,
+      "valid": true,
+      "values": {
+        "company": "示例公司戊",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-005",
+        "demand": "ERP",
+        "lead_id": "L007",
+        "received_at": "2026-12-01",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L008",
+        "示例公司戊",
+        "demo-contact-005",
+        "知识库",
+        "示例表单B",
+        "2026-12-03",
+        "yes"
+      ],
+      "row_number": 9,
+      "valid": true,
+      "values": {
+        "company": "示例公司戊",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-005",
+        "demand": "知识库",
+        "lead_id": "L008",
+        "received_at": "2026-12-03",
+        "source": "示例表单B"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L009",
+        "示例公司己",
+        "demo-contact-006",
+        "ERP",
+        "示例表单A",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 10,
+      "valid": true,
+      "values": {
+        "company": "示例公司己",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-006",
+        "demand": "ERP",
+        "lead_id": "L009",
+        "received_at": "2026-12-01",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [],
+      "raw_fields": [
+        "L010",
+        "示例公司庚",
+        "demo-contact-006",
+        "ERP",
+        "示例导入C",
+        "2026-12-03",
+        "yes"
+      ],
+      "row_number": 11,
+      "valid": true,
+      "values": {
+        "company": "示例公司庚",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-006",
+        "demand": "ERP",
+        "lead_id": "L010",
+        "received_at": "2026-12-03",
+        "source": "示例导入C"
+      }
+    },
+    {
+      "issues": [
+        {
+          "code": "required",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-007",
+          "field": "company",
+          "lead_id": "L011",
+          "message": "Required field is blank.",
+          "row_number": 12
+        }
+      ],
+      "raw_fields": [
+        "L011",
+        "",
+        "demo-contact-007",
+        "经营日报",
+        "示例表单A",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 12,
+      "valid": false,
+      "values": {
+        "company": "",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-007",
+        "demand": "经营日报",
+        "lead_id": "L011",
+        "received_at": "2026-12-01",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [
+        {
+          "code": "duplicate_lead_id",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-008",
+          "field": "lead_id",
+          "lead_id": "L012",
+          "message": "Every occurrence of a repeated normalized lead_id is invalid.",
+          "row_number": 13
+        }
+      ],
+      "raw_fields": [
+        "L012",
+        "示例公司辛",
+        "demo-contact-008",
+        "知识库",
+        "示例表单B",
+        "2026-12-01",
+        "yes"
+      ],
+      "row_number": 13,
+      "valid": false,
+      "values": {
+        "company": "示例公司辛",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-008",
+        "demand": "知识库",
+        "lead_id": "L012",
+        "received_at": "2026-12-01",
+        "source": "示例表单B"
+      }
+    },
+    {
+      "issues": [
+        {
+          "code": "duplicate_lead_id",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-009",
+          "field": "lead_id",
+          "lead_id": "L012",
+          "message": "Every occurrence of a repeated normalized lead_id is invalid.",
+          "row_number": 14
+        }
+      ],
+      "raw_fields": [
+        "L012",
+        "示例公司辛",
+        "demo-contact-009",
+        "知识库",
+        "示例导入C",
+        "2026-12-02",
+        "yes"
+      ],
+      "row_number": 14,
+      "valid": false,
+      "values": {
+        "company": "示例公司辛",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-009",
+        "demand": "知识库",
+        "lead_id": "L012",
+        "received_at": "2026-12-02",
+        "source": "示例导入C"
+      }
+    },
+    {
+      "issues": [
+        {
+          "code": "future_date",
+          "contact_permission": "yes",
+          "contact_ref": "demo-contact-010",
+          "field": "received_at",
+          "lead_id": "L013",
+          "message": "Received date is later than as_of.",
+          "row_number": 15
+        }
+      ],
+      "raw_fields": [
+        "L013",
+        "示例公司壬",
+        "demo-contact-010",
+        "ERP",
+        "示例表单A",
+        "2026-12-05",
+        "yes"
+      ],
+      "row_number": 15,
+      "valid": false,
+      "values": {
+        "company": "示例公司壬",
+        "contact_permission": "yes",
+        "contact_ref": "demo-contact-010",
+        "demand": "ERP",
+        "lead_id": "L013",
+        "received_at": "2026-12-05",
+        "source": "示例表单A"
+      }
+    },
+    {
+      "issues": [
+        {
+          "code": "required",
+          "contact_permission": "yes",
+          "contact_ref": "",
+          "field": "contact_ref",
+          "lead_id": "L014",
+          "message": "Required field is blank.",
+          "row_number": 16
+        }
+      ],
+      "raw_fields": [
+        "L014",
+        "示例公司癸",
+        "",
+        "知识库",
+        "示例表单B",
+        "2026-12-03",
+        "yes"
+      ],
+      "row_number": 16,
+      "valid": false,
+      "values": {
+        "company": "示例公司癸",
+        "contact_permission": "yes",
+        "contact_ref": "",
+        "demand": "知识库",
+        "lead_id": "L014",
+        "received_at": "2026-12-03",
+        "source": "示例表单B"
+      }
+    }
+  ],
+  "summary": {
+    "collapsed_eligible_duplicate_rows": 1,
+    "do_not_contact": 1,
+    "groups": 6,
+    "input_rows": 15,
+    "invalid_rows": 5,
+    "needs_review": 3,
+    "ready_for_review": 2,
+    "valid_rows": 10
+  },
+  "version": "0.1.0"
+}

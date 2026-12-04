@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>东织AI线索清洗与人工交接示例</title>
+<style>
+:root{font-family:system-ui,-apple-system,"PingFang SC",sans-serif;color:#173f39;background:#edf3ef;line-height:1.65}
+*{box-sizing:border-box}body{margin:0}main{max-width:1440px;margin:auto;padding:36px 24px 60px}
+header{border-top:5px solid #165d4d;background:#fff;padding:26px;border-radius:12px}h1{font-size:clamp(24px,4vw,36px);line-height:1.3;margin:8px 0 16px}
+.eyebrow{letter-spacing:.12em;font-size:12px;font-weight:700;color:#476b61}.badge{display:inline-block;background:#fff3d2;color:#6b4a00;padding:4px 12px;border-radius:20px;font-size:14px}
+.meta{font-size:13px;color:#46665d;overflow-wrap:anywhere}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+.metric,section{background:#fff;border:1px solid #d6e3d9;border-radius:12px;padding:20px}.metric strong{font-size:30px;display:block}.metric span{font-size:13px;color:#55766a}
+section{margin-top:18px}h2{font-size:20px;margin:0 0 12px}p{margin:10px 0}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:12px;border-bottom:1px solid #e3ebe5;text-align:left;vertical-align:top;white-space:pre-wrap;overflow-wrap:anywhere;min-width:100px}th{background:#f3f7f3;color:#37594d}
+footer{font-size:13px;margin-top:24px;color:#55766a}a{color:#165d4d}.note{border-left:4px solid #d3a344;padding-left:14px}
+@media(max-width:650px){main{padding:18px 12px 36px}header,section{padding:18px}.metrics{grid-template-columns:repeat(2,1fr)}.metric{padding:16px}}
+</style></head><body><main>
+<header><div class="eyebrow">EASTLOOMMIND · AI获客智能体基础模块</div><h1>线索清洗与人工交接</h1>
+<span class="badge">独立合成数据 · 全部分组 pending</span>
+<p>把来源留下，把冲突标清，再交给人核对。</p>
+<div class="meta">输入：leads_demo.csv · 判断日期：2026-12-04<br>源文件 SHA-256：fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b</div></header>
+<div class="metrics"><div class="metric"><strong>15</strong><span>输入行</span></div><div class="metric"><strong>5</strong><span>无效行</span></div><div class="metric"><strong>6</strong><span>有效记录分组</span></div><div class="metric"><strong>1</strong><span>可折叠重复行</span></div></div>
+<section><h2>先看结果</h2><p>10 条有效记录归为 6 组：ready_for_review 2 组，do_not_contact 1 组，needs_review 3 组。</p>
+<p class="note">仅 1 条重复行符合一致 yes 记录的折叠规则。分组数量减少不等于自动合并；所有分组仍待人工复核。</p></section>
+<section><h2>全部分组与交接</h2><p class="meta">表格可左右滚动查看全部字段。</p><div class="scroll"><table><thead><tr><th>组</th><th>联系标识（规范化）</th><th>状态</th><th>原因</th><th>公司全部变体</th><th>需求全部变体</th><th>来源记录 ID</th><th>来源</th><th>候选代表 ID</th></tr></thead><tbody><tr><td>G001</td><td>demo-contact-001</td><td>ready_for_review</td><td>[]</td><td>[&quot;示例公司甲&quot;]</td><td>[&quot;经营日报&quot;]</td><td>[&quot;L001&quot;, &quot;L002&quot;]</td><td>[&quot;示例表单A&quot;, &quot;示例表单B&quot;]</td><td>L002</td></tr><tr><td>G002</td><td>demo-contact-002</td><td>ready_for_review</td><td>[]</td><td>[&quot;示例公司乙&quot;]</td><td>[&quot;知识库&quot;]</td><td>[&quot;L003&quot;]</td><td>[&quot;示例导入C&quot;]</td><td>L003</td></tr><tr><td>G003</td><td>demo-contact-003</td><td>do_not_contact</td><td>[&quot;permission_no&quot;]</td><td>[&quot;示例公司丙&quot;]</td><td>[&quot;经营日报&quot;]</td><td>[&quot;L004&quot;, &quot;L005&quot;]</td><td>[&quot;示例表单A&quot;, &quot;示例导入C&quot;]</td><td></td></tr><tr><td>G004</td><td>demo-contact-004</td><td>needs_review</td><td>[&quot;permission_unknown&quot;]</td><td>[&quot;示例公司丁&quot;]</td><td>[&quot;ERP&quot;]</td><td>[&quot;L006&quot;]</td><td>[&quot;示例表单B&quot;]</td><td></td></tr><tr><td>G005</td><td>demo-contact-005</td><td>needs_review</td><td>[&quot;demand_conflict&quot;]</td><td>[&quot;示例公司戊&quot;]</td><td>[&quot;ERP&quot;, &quot;知识库&quot;]</td><td>[&quot;L007&quot;, &quot;L008&quot;]</td><td>[&quot;示例表单A&quot;, &quot;示例表单B&quot;]</td><td></td></tr><tr><td>G006</td><td>demo-contact-006</td><td>needs_review</td><td>[&quot;company_conflict&quot;]</td><td>[&quot;示例公司己&quot;, &quot;示例公司庚&quot;]</td><td>[&quot;ERP&quot;]</td><td>[&quot;L009&quot;, &quot;L010&quot;]</td><td>[&quot;示例表单A&quot;, &quot;示例导入C&quot;]</td><td></td></tr></tbody></table></div></section>
+<section><h2>无效记录问题</h2><div class="scroll"><table><thead><tr><th>CSV记录号</th><th>原始 ID</th><th>原始联系标识</th><th>原始联系标记</th><th>字段</th><th>问题代码</th><th>说明</th></tr></thead><tbody><tr><td>12</td><td>L011</td><td>demo-contact-007</td><td>yes</td><td>company</td><td>required</td><td>Required field is blank.</td></tr><tr><td>13</td><td>L012</td><td>demo-contact-008</td><td>yes</td><td>lead_id</td><td>duplicate_lead_id</td><td>Every occurrence of a repeated normalized lead_id is invalid.</td></tr><tr><td>14</td><td>L012</td><td>demo-contact-009</td><td>yes</td><td>lead_id</td><td>duplicate_lead_id</td><td>Every occurrence of a repeated normalized lead_id is invalid.</td></tr><tr><td>15</td><td>L013</td><td>demo-contact-010</td><td>yes</td><td>received_at</td><td>future_date</td><td>Received date is later than as_of.</td></tr><tr><td>16</td><td>L014</td><td></td><td>yes</td><td>contact_ref</td><td>required</td><td>Required field is blank.</td></tr></tbody></table></div></section>
+<section><h2>人工接手</h2><p>仅有效记录参与分组和权限判定。请先处理无效记录问题；无效行中的 no 标记保留在问题表与 JSON 中，不会自动替有效组判定权限。再核对来源、联系标记和岗位责任。do_not_contact 组保留在交接中并阻断联系；ready_for_review 仅表示可进入人工复核。</p>
+<p>contact_permission 是演示业务输入，不是实际同意、有效授权或法律资格证明。本例不推断客户意图，不抓取资料，不调用模型，不发送信息。</p>
+<p>summary.json 保留原始字符串与全部记录来源。CSV 对危险公式开头添加单引号，显示值可能与 JSON 原始 ID 不同。verify 重算全部五份输出字节，只检查一致性，不提供身份认证、签名或不可伪造审计。</p></section>
+<footer>东织AI（Eastloommind）· 广州东织彤雅网络科技有限责任公司 · <a href="https://eastloommind.com/">东织AI官网</a></footer>
+</main></body></html>

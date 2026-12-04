@@ -1,0 +1,6 @@
+record_type,input_sha256,as_of,row_number,lead_id,contact_ref,contact_permission,field,code,message
+issue,fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b,2026-12-04,12,L011,demo-contact-007,yes,company,required,Required field is blank.
+issue,fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b,2026-12-04,13,L012,demo-contact-008,yes,lead_id,duplicate_lead_id,Every occurrence of a repeated normalized lead_id is invalid.
+issue,fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b,2026-12-04,14,L012,demo-contact-009,yes,lead_id,duplicate_lead_id,Every occurrence of a repeated normalized lead_id is invalid.
+issue,fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b,2026-12-04,15,L013,demo-contact-010,yes,received_at,future_date,Received date is later than as_of.
+issue,fb9f31e178a803f23b373cba8b68dbe8f9aff449bcbbe3073230e861e281ab3b,2026-12-04,16,L014,,yes,contact_ref,required,Required field is blank.
